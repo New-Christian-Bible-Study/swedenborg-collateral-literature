@@ -22,6 +22,7 @@ ifdef::env-vscode[]
 include::{docdir}/Kings-Bruce/Solomon/ch18.adoc[]
 include::{docdir}/Kings-Bruce/Solomon/ch19.adoc[]
 include::{docdir}/Kings-Bruce/Solomon/ch20.adoc[]
+include::{docdir}/Kings-Bruce/Solomon/ch21.adoc[]
 //ENDLISTA
 endif::[]
 
@@ -29,5 +30,6 @@ ifndef::env-vscode[]
 include::./ch18.adoc[]
 include::./ch19.adoc[]
 include::./ch20.adoc[]
+include::./ch21.adoc[]
 //ENDLISTB
 endif::[]

@@ -1,5 +1,5 @@
 = The First Three Kings of Israel
-By the Rev. William Bruce - 1859
+By the Rev. William Bruce - 1859, pub.1879
 :fullbook:
 :ncbs-reign:
 include::{docdir}/Kings-Bruce/Kings-template-attributes.adoc[]
