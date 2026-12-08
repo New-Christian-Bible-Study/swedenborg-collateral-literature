@@ -1,7 +1,9 @@
 
-=== LECTURE IV PROOFS AND ILLUSTRATIONS, EVINCING THAT THE SCRIPTURES ARE WRITTEN ACCORDING TO THE LAW OR RULE DEVELOPED IN THE LAST LECTURE
+//=== Lecture IV. Proofs And Illustrations, Evincing That The Scriptures Are Written According To The Law Or Rule Developed In The Last Lecture
 
-----
+include::{docdir}/Assertions-Noble/summaries/Summary_Outline_of_Lecture_4.adoc[]
+
+////
 I. Of the Style proper to a Divine Composition.
 
 Such a Style afforded by the Relation of Analogy between natural things and spiritual, as explained in the last Lecture.
@@ -23,177 +25,113 @@ light which results from the application of the Rule of Analogy between natural 
 2. The Lord's great sacrifice upon tre mountains of Israel (Ezek. xxxix. 17 to 20) ;
 prophecy of his Second Coming in the clouds of heaven (Matt xxiv. 29. 30) ;
 3. John's vision of spiritual Babylon (Rev. xvii. 3 to 6).
-----
+////
 
-I. There cannot, certainly, be a more interesting and momentous excercise proposed to the reflecting mind, than to investigate the nature of that speech or language which God uses, or might be expected to use, in communicating a divinely inspired
-Nothing can be more agreeable to reason that to pre-suppose, that the style of language in which God speaks to man, must be very different from that in which men generally speak to each other; and that its beauties and excellences, though necessarily of the most transcendant des-
+---
 
-code of knowledge on heavenly subjects.
+I. There cannot, certainly, be a more interesting and momentous exercise proposed to the reflecting mind, than to investigate the nature of that speech or language which God uses, or might be expected to use, in communicating a divinely inspired code of knowledge on heavenly subjects. +
+Nothing can be more agreeable to reason than to pre-suppose, that the style of language in which God speaks to man must be very different from that in which men generally speak to each other; and that its beauties and excellences, though necessarily of the most transcendant description, must, nevertheless, be quite different in their kind, from those which adorn the best human compositions. +
+That is a dictate of reason as well as of revelation which declares, that God's thoughts are not as our thoughts, nor his ways as our ways (Isaiah 55:8); and also, that the things most highly esteemed among men, -- the wisdom of this world, -- may be mere foolishness in the sight of God. (1 Corinthians 3:19)
 
-cription, must, nevertheless, be quite different in their kind, from those which adorn the best human compositions.
-of reason as well as of revelation which declares, that God's thoughts are not as our thoughts, nor his ways as our ways*; and also, that
+Some have been disgusted with the Scriptures of Divine Truth, and have thought it an argument against their divine origin, because they are not written in the style of the orations of Demosthenes, -- or of the philosophical disquisitions of Plato and Aristotle, -- or of the legal pandects of Justinian; -- because they do not display the tinsel rhetoric of the orator, the artificial subtlety of the dialectician, or the systematic arrangement of the digester of a code of laws, or of a body of divinity. +
+Had the Scriptures, however, been composed in any of these styles, I suspect that they would not have been deemed, even by the same parties, a whit more worthy of reception.
 
-That is a dictate
+We should then have been told, (and with more reason than accompanies any of the objections made to them as they are), that they savoured too much of art and contrivance; -- that it were unworthy of the Divine Majesty to compete with man the palm of elegance or ornament of style, or to be bound to that kind of order which is necessary to the feebleness of human intellect; -- that a divine composition might naturally be expected to disregard these trifles, and to possess a style peculiar to itself. And this would be a just statement of the case.
 
-* Isa. lv. 8.
+If the thoughts and ways of God differ from ours, it undoubtedly must be, by their infinite superiority. +
+For as the heavens are higher than the earth, so are his ways higher than our ways, and his thoughts than our thoughts. (Isaiah 55:9)
 
-
-the things most highly esteemed among men, -- the wisdom of this world, -- may be mere foolishness in the sight of God.* Some have
-Seen disgusted with the Scriptures of Divine Truth, and have thought it an argument against their divine origin, because they are not written in the style of the orations of Demosthenes, -- or of the philosophical disquisitions of Plato and Aristotle, -- or of the legal pandects of Justinian; -- because they do not display the tinsel rhetoric of the orator, the artificial subtlety of the dialectician, or the systematic arrangement of the digester of a code of laws, or of
-Had the Scriptures, however, been composed a body of divinity.
-in any of these styles, I suspect that they would not have been deemed, even by the same parties, a whit more worthy of reception.
-We should then have been told, (and with more reason than accompanies any of the objections made to them as they are,) that they savoured too much of art and contrivance; -- that it were unworthy of the Divine Majesty to compete with man the palm of elegance or ornament of style, or to be bound to that kind of order which is necessary to the feebleness of human intellect; -- that a divine composition might naturally be expected to disregard these trifles, and to possess a style peculiar to itself. And this would be
-If the thoughts and ways of God a just statement of the case.
-differ from ours, it undoubtedly must be, by their infinite supe-
-" For as the heavens are higher than the earth, so are riority.
-his ways higher than our ways, and his thoughts than our thoughts."!
-
+====
 Now it is the chief object of these Lectures to shew, that this is the character of the books called the Holy Scriptures or Word of
-God; that they are distinguished from all other compositions by the profoundness of their matter, and by the depth of wisdom with which they are inwardly replete; but that the divine style of writing consists in conveying this wisdom with the utmost fulness, and in the most uninterruptedly coherent series, under the veil of a continued chain of natural images, -- in an outwardly simple style of nature.
+God; that they are distinguished from all other compositions by the profoundness of their matter, and by the depth of wisdom with which they are inwardly replete; but that the divine style of writing consists in conveying this wisdom with the utmost fulness, and in the most uninterruptedly coherent series, under the veil of a continued chain of natural images, -- in an outwardly simple style of language, borrowed entirely from the appearances that exist in nature.
+====
 
-language, borrowed entirely from the appearances that exist in
-This we have already repeatedly advanced: we have stated,
-also, that the genuine import of the Holy Scriptures might be clearly ascertained, and the whole seen to be worthy of a
-Divine Origin, were it generally known that there is a constant
+This we have already repeatedly advanced: we have stated, also, that the genuine import of the Holy Scriptures might be clearly ascertained, and the whole seen to be worthy of a Divine Origin, +
+- were it generally known that _there is a constant Relation established from creation between moral, intellectual, and spiritual essences, and physical, sensible, and material forms_; +
+- were the Law which governs this Relation distinctly understood; +
+- and were it applied to the decyphering of the symbolic language, of which the letter of the Word of God is every where composed.
 
-* 1 Cor. iii. 19.
-
-f Isa. iv. 9.
-Relation established from creation between moral, intellectual, and spiritual essences, and physical, sensible, and material forms; were the
-Law which governs this Eelation distinctly understood; and were it applied to the decyphering of the symbolic language, of which the letter of the Word of God is every where composed.
 This application then we are to make in this Lecture and our next, and to offer Proofs and Illustrations, to evince, that the Scriptures are written, throughout, according to this Law or Rule.
 
 The nature of this Analogy, and of the Law which governs it,
-we endeavoured to investigate in our last Lecture: when we found that man is affirmed by the Scriptures, (and reason cannot dissent from the discovery,) to be created in the image and likeness of
-God: -- which, upon the most general interpretation, can mean no less, than that he is provided with faculties and powers for receiving,
+we endeavoured to investigate in our last Lecture: when we found that man is affirmed by the Scriptures, (and reason cannot dissent from the discovery), to be created in the image and likeness of
+God: -- which, upon the most general interpretation, can mean no less, than that he is provided with faculties and powers for receiving, in a finite degree, those attributes and qualities which exist in their infinite fulness in the divine nature. +
+Thus the high endowments of the human mind, as enjoyed in their primitive and proper state, without the perversions which evil has introduced, must be derivative resemblances, images, and types, of underived, original, real, archetypes in God.
 
-in a finite degree, those attributes and qualities which exist in their
-Thus the high endowments infinite fulness in the divine nature.
-of the human mind, as enjoyed in their primitive and proper state,
-without the perversions which evil has introduced, must be deriva*
+But we have seen, likewise, that all things in the human body are images and types of certain essences and antitypes which exist in the mind; of which man has so clear an intuitive perception, that he often uses, in common discourse, images taken from the organs of his body, to express the affections and other properties of his mind. +
+And we have seen further, that as man is, in a certain manner, an image of God, so all the inferior parts of the creation are, in a certain manner, images of man, and thus are, each in its respective station, lower types of certain antitypes in him.
 
-tive resemblances, images, and types, of underived, original, real,
-But we have seen, likewise, that all things in archetypes in God.
-the human body are images and types of certain essences and antitypes which exist in the mind; of which man has so clear an intuitive perception, that he often uses, in common discourse, images taken from the organs of his body, to express the affections and other properties of his mind. And we have seen further, that as man is, in a certain manner, an image of God, so all the inferior parts of the creation are, in a certain manner, images of man, and types in him.
+Thus we have found by various examples, (and the evidences of the fact might be multiplied to such an extent, as to render negation extremely difficult), that all things in nature, being outward productions from inward essences, are natural, sensible, and material types, of moral, intellectual, and spiritual antitypes, and finally of their prototypes in God. +
+We have seen also, that were the relation between natural types and their spiritual antitypes in all cases fully known, a style of writing might be constructed, in which, while none but natural images were used, purely intellectual ideas should be most fully expressed.
 
-thus are, each in its respective station, lower types of certain antiThus we have found by various examples, (and the evidences of the fact might be multiplied to such an extent, as to render negation extremely difficult,) that all things in nature, being outward productions from inward essences, are natural, sensible,
-and material types, of moral, intellectual, and spiritual antitypes,
-and finally of their prototypes in God. We have seen also, that were the relation between natural types and their spiritual antitypes in all cases fully known, a style of writing might be constructed, in which, while none but natural images were used, purely intellectual
-That such a style of com-
+That such a style of composition has been constructed, -- that numerous traces of it still exist, and that in ancient times it was extensively understood, --- are propositions which have also, I trust, been satisfactorily demonstrated.
 
-ideas should be most fuEy expressed.
+II. The existence of such a Relation of Analogy being thus, it is hoped, clearly established, with the possibility of a style of writing being constructed by its aid, which would be singularly adapted for giving full expression to spiritual and divine ideas;
+the question now before us is, Are the Scriptures written in this style? +
+The answer must be in the affirmative, if, on applying this
+principle to the decyphering of their language, we find that we everywhere obtain a clear interpretation, consistent with itself, and worthy of a Divine Author.
+But, in agreement with the plan which we have pursued in our former Lectures, we will first offer some remarks to shew, that if the Scriptures really are the productions of a Divine Author, and thus are written by a plenary divine inspiration, they must be composed in this style, and could be composed in no other.
 
-position has been constructed, -- that numerous traces of it still exist, and that in ancient times it was extensively understood,- -- 
-are propositions which have also. I trust, been satisfactorily demonstrated.
+1. In our first Lecture we endeavoured to evince, that a Composition which has in reality God for its author, must, as to its contents, be infinite and divine, exhibiting, in every page, the glories of eternal wisdom; and in our second Lecture we offered arguments to prove, that this must chiefly be treasured in an internal sense distinct from that of the letter, -- that a composition which is really the Word of God, as the Scriptures assume to be, must contain stores of wisdom in its bosom independently of anything that appears upon the surface. +
+In our last, whilst we endeavoured to establish the certainty of there being a fixed Revelation of Analogy between things natural, spiritual, and divine, we shewed, that the ground of this is, because the whole Universe is actually an Outbirth from the Deity, and thence must bear, in all its parts, an immutable Revelation to the attributes and essential properties of the Divine Nature.
 
-II. The existence of such a Eelation of Analogy being thus, it is hoped, clearly established, with the possibility of a style oi writing being constructed by its aid, which would be singularly adapted for giving full expression to spiritual and divine ideas;
-the question now before us is, Are the Scriptures written in this
-The answer must be in the affirmative, if, on applying this style?
-principle to the decyphering of their language, we find that we every where obtain a clear interpretation, consistent with itself,
+Now, I think, it will, upon a little reflection, appear, that the communication of a Revelation from God to man, must follow the same general law as that which regulated the production of the creation; that as, in the works of God, spiritual essences gave birth, in nature, to material objects, so, in the Word of God, spiritual ideas, to become perceptible in the natural world, must invest themselves with natural expressions composed of images taken from that world: and thus, as material and natural things answer to moral, spiritual, and divine ones, so do the literal and natural expressions of Scripture answer to spiritual and divine ideas.
 
-and worthy of a Divine Author.
-But, in agreement with the plan which we have pursued in our former Lectures, we will first offer some remarks to shew, that if the Scriptures really are the productions of a Divine Author, and thus are written by a plenary divine inspiration, they must be composed in this style, and could be com-
+As, again, the objects of nature could not have been produced by the Divine Hand independently of any connexion with spiritual and divine essences; so neither could a composition in natural language be produced by the Divine Mind, except by the intervention of spiritual and divine ideas. And both the works and Word of God having such an origin, must be connected with that origin by a determinate Revelation of Analogy; and thus, no Composition really communicated by a Plenary Divine Inspiration, can be written in any style but that which follows the Law of this Revelation. We will consider this a little further.
 
-posed in no other.
+(1.) When the Divine Truth proceeds from God to irradiate the minds of all intelligent created beings, it evidently must proceed according to the same order as that by which all creation itself proceeded from Him.
+What can the Divine Truth be conceived essentially to be, but a certain spiritual light, which communicates perceptions to the minds of all intelligent creatures, according to their respective natures and capacities, whether they be adapted for the apprehension of much truth or little? just as natural light, to which we have seen it answers by analogy, communicates sensations to the eye, and this also with much variety, according to the structure of the organ; thus the eagle is recreated by the full blaze of day, whilst the owl is reduced by it to a state of torpor, and can only enjoy its existence in the obscure gloom of night.
 
-1. In our first Lecture we endeavoured to evince, that a Composition which has in reality God for its author, must, as to its contents, be infinite and divine, exhibiting, in every page, the glories of eternal wisdom: and in our second Lecture we offered arguments to prove, that this must chiefly be treasured in an inter-
+Neither the spiritual light nor the natural light is inherent in the objects which receive it, but is in both cases imparted from a source extraneous to them. As the natural light is not inherent in the eye, and no sensation of it is present but when it flows into the eye from a luminous body, either immediately or by reflection; so neither is spiritual light inherent in the understanding, and no perception of truth can be enjoyed, but by a communication from the Source of Truth, either immediately or by derivation.
 
-nal sense distinct from that of the letter, -- that a composition which is really the "Word of God, as the Scriptures assume to be,
-must contain stores of wisdom in its bosom independently of any
-In our last, whilst we enthing that appears upon the surface.
-deavoured to establish the certainty of there being a fixed Eelation of Analogy between things natural, spiritual, and divine, we shewed,
-that the ground of this is, because the whole Universe is actually an Outbirth from the Deity, and thence must bear, in all its parts,
-an immutable Eelation to the attributes and essential properties of
-Now, I think, it will, upon a little reflection,
-the Divine Nature.
-appear, that the communication of a Eevelation from God to man,
-must follow the same general law as that which regulated the production of the creation; that as, in the works of God, spiritual essences gave birth, in nature, to material objects, so, in the Word of God, spiritual ideas, to become perceptible in the natural world,
-must invest themselves with natural expressions composed of images taken from that world: and thus, as material and natural things answer to moral, spiritual, and divine ones, so do the literal and natural expressions of Scripture answer to spiritual and divine ideas.
+If we admit there to be angels and archangels about the throne of God, they doubtless must be purely spiritual beings, all whose perceptions must be of the most purely spiritual and exalted nature; still, even such beings as these must be merely receptive subjects, destitute of the power of possessing wisdom absolutely as their own, without a continual communication from the Only Fountain of Wisdom in God -- for had they such a power, they would actually be Gods themselves -- consequently, their perceptions of wisdom must be the emanation of Divine Truth, which ever flows from God, like spiritual light from a spiritual sun, as received in their minds.
 
-As, again, the objects of nature could not have been produced by the Divine Hand independently of any connexion with spiritual and divine essences; so neither could a composition in natural language be produced by the Divine Mind, except by the intervention of spiritual and divine ideas. And both the works and Word of God having such an origin, must be connected with that origin by a determinate Eelation of Analogy; and thus, no Composition really communicated by a Plenary Divine Inspiration, can be written in any style but that which follows the Law of this Eelation. We will consider this a little further.
+This is a distinction necessary to be regarded.
 
-(1.) When the Divine Truth proceeds from God to irradiate the minds of all intelligent created beings, it evidently must proceed according to the same order as that by which all creation itself
-What can the Divine Truth be conproceeded from Him.
-ceived essentially to be, but a certain spiritual light, which communicates perceptions to the minds of all intelligent creatures,
-according to their respective natures and capacities, whether they be adapted for the apprehension of much truth or little? just as natural light, to which we have seen it answers by analogy, communicates sensations to the eye, and this also with much variety,
-according to the structure of the organ; thus the eagle is recreated by the full blaze of day, whilst the owl is reduced by it to a state of torpor, and can only enjoy its existence in the obscure gloom of night.
+While it is certain, that no created being, not even the highest and most distinguished, can enjoy a single ray of Truth which is not conveyed to him from its Infinite Fountain, it is equally certain, that the perceptions of truth thus existing in a finite mind, must differ immensely from the Truth itself, as existing in its Infinite Original.
 
-Neither the spiritual light nor the natural light is inherent in the objects which receive it, but is in both cases imparted from
-As the natural light is not inherent a source extraneous to them.
-in the eye, and no sensation of it is present but when it flows into the eye from a luminous body, either immediately or by reflection; so neither is spiritual light inherent in the understanding, and no per-
+It is modified by the limited capacities of the receptive mind, and by its descent into a lower sphere.
+Its form is no longer the same, though one that answers to it by an exact analogy.
 
-ception of truth can be enjoyed, but by a communication from the
-Source of Truth, either immediately or by derivation.
+The pure Divine Truth has already clothed itself with a veil, though a very transparent one, taken from the angelic nature by which it is received: and if it be made the subject of oral enunciation, the language for expressing it must be borrowed from the ideas of the angels, and from the objects of the angelic world; still, the purely divine ideas will not cease to exist within.
 
-If we admit there to be angels and archangels about the throne of God, they doubtless must be purely spiritual beings, all whose perceptions must be of the most purely spiritual and exalted still, even such beings as these must be merely receptive nature;
-
-
-subjects, destitute of the power of possessing wisdom absolutely as their own, without a continual communication from the Only
-
-Fountain of Wisdom in God: -- for had they such a power, they would actually be Gods themselves: -- consequently, their percep-
-
-tions of wisdom must be the emanation of Divine Truth, which ever flows from God, like spiritual light from a spiritual sun, as received in their minds.
-
-This is a distinction necessary to be re-
-
-garded.
-
-While it is certain, that no created being, not even the highest and most distinguished, can enjoy a single ray of Truth which is not conveyed to him from its Infinite Fountain, it is equally certain, that the perceptions of truth thus existing in a finite mind, must differ immensely from the Truth itself, as existing
-It is modified by the limited capacities of in its Infinite Original.
-
-exact analogy.
-
-the receptive mind, and by its descent into a lower sphere.
-form is no longer the same, though one that answers to it by an
-The pure Divine Truth has already clothed itself with a veil, though a very transparent one, taken from the angelic nature by which it is received: and if it be made the subject of oral enunciation, the language for expressing it must be borrowed from the ideas of the angels, and from the objects of the angelic
-
-Its world;
-
-still, the purely divine ideas will not cease to exist within.
-
-So it is with natural light.
+So it is with natural light. +
 This exists in its purity only in the sun; and even in the objects which reflect it best it loses much of its brightness; and it assumes a boundless variety of tints of colour and degrees of shade, all borrowed from the bodies on which it falls or through which it shines: yet in all these modifications the light itself exists.
 
-But we know well that the divine creative operations have not been confined to the production of the spiritual and heavenly worlds: natural and material worlds were formed also: and all the objects that exist according to order in the natural worlds, are, as we have already seen, still outbirths from God Himself: deriving their being from the perfections that exist in the divine nature forming, in the lowest sphere, types of those perfections; and presenting, in fact, a divinely constructed mirror, in which spiritual and divine things may be seen and read.
-Suppose then a sphere or emanation of Divine Truth to flow forth from God, and not to stop till it reach the lowest base of creation, and there to present itself in natural language j Of what might that language be ex-
+But we know well that the divine creative operations have not been confined to the production of the spiritual and heavenly worlds: natural and material worlds were formed also: and all the objects that exist according to order in the natural worlds, are, as we have already seen, still outbirths from God Himself: deriving their being from the perfections that exist in the divine nature; forming, in the lowest sphere, types of those perfections; and presenting, in fact, a divinely constructed mirror, in which spiritual and divine things may be seen and read.
 
+Suppose then a sphere or emanation of Divine Truth to flow forth from God, and not to stop till it reach the lowest base of creation, and there to present itself in natural language. Of what might that language be expected to consist, but of images taken from the objects that appear in nature, and from the common modes of thinking and acting of the beings whom it there found?
 
+As Divine Truth, if enunciated in the angelic world, must take its expression from the ideas of the angels and from the objects of their world; so must it, in the natural world, take its expression from the ideas of men, and from the objects of their world; that is, from such ideas as the objects of the natural world would suggest to its inhabitants. 
 
-pected to consist, but of images taken from the objects that appear in nature, and from the common modes of thinking and acting of the beings whom it there found?
-As Divine Truth, if enunciated in the angelic world, must take its expression from the ideas of the angels and from the objects of their world;
-so must it, in the natural world, take its expression from the ideas of men, and from the objects of their world; that is, from such ideas as the objects of the natural world would suggest to its inhabitants. We have seen in our second Lecture, that natural language, or language such as is spoken by the inhabitants of a natural world, can be conceived and uttered no where but in the natural world; -- just as, according to man, -- unspeakable by natural organs; and it was this language,
+We have seen in our second Lecture, that natural language, or language such as is spoken by the inhabitants of a natural world, can be conceived and uttered no where but in the natural world; -- just as, according to the Apostle Paul, the language of angels is such as is ineffable to man, -- unspeakable by natural organs; and it was this language,not natural speech, which he heard, when he was transported as to his spirit into angelic society.
 
-to the Apostle Paul, the language of angels is such as is ineffable not natural speech, which he heard, when he was transported as to his spirit into angelic society: Of course, should the Divine
-Being give a revelation of his Divine Truth to men on earth, the ideas of pure divine truth could not present themselves in natural language till they had descended into the natural world: and then they would clothe themselves in language drawn from the appearances that exist in the natural world; which they might con-
+Of course, should the Divine Being give a revelation of his Divine Truth to men on earth, the ideas of pure divine truth could not present themselves in natural language till they had descended into the natural world: and then they would clothe themselves in language drawn from the appearances that exist in the natural world; which they might conveniently do, because all natural objects, answering by an immutable relation to spiritual and divine essences, afford suitable images for giving them expression.
 
-veniently do, because all natural objects, answering by an immutable relation to spiritual and divine essences, afford suitable images for
-
-Thus, and no otherwise, could a book,
-giving them expression.
-written by a Plenary Divine Inspiration, be given to man: if then the Scriptures are such a book, they must be composed in a style of writing constructed in agreement with the Relation of Analogy established by the laws of creation between natural things and spiritual.
+Thus, and no otherwise, could a book, written by a Plenary Divine Inspiration, be given to man: if then the Scriptures are such a book, they must be composed in a style of writing constructed in agreement with the Relation of Analogy established by the laws of creation between natural things and spiritual.
 
 (2.) We have seen also, when speaking of this style of writing in our last Lecture, that it is capable of conveying spiritual and divine ideas with a fulness that no other kind of language could afford. This is a reason why the Word of God would be expressed in the symbolic language which we find it clothed with, and not in the abstract, metaphysical language of philosophers, even had it been possible to give it in the latter style; which it was not.
 Such abstract, metaphysical language is adapted to the use of men rendered intelligent by the advantages of Revelation, and of men highly illuminated by mediate Revelation; but not of those who are the subjects of immediate Revelation, or who are inspired to write the Word of God itself.
 Besides, in the times of remote antiquity,
 this artificial language was entirely unknown; and there was no occasion for it, so long as the more forcible and expressive language
-Eevelation regards man of analogy continued to be understood.
+Revelation regards man of analogy continued to be understood.
 as a spiritual being, the destined inhabitant of an eternal world:
 and its object is, to communicate such knowledge as is necessaiy to raise man to a capacity of filling, in that eternal world, a station,
 of happiness and honour: and this knowledge is such as regards the existence and attributes of God, man's immortal destiny, and the
 The knowmeans of acquiring the qualifications for enjoying it.
 
-ledge necessary to man's existence in the natural world, -- whatever belongs to that which is called the light of nature, -- though also imparted continually, together with life, from God; and though, as was shewn in our first Lecture, incapable of existing, in any high perfection, separately from the light of Eevelation; is, nevertheless,
+ledge necessary to man's existence in the natural world, -- whatever belongs to that which is called the light of nature, -- though also imparted continually, together with life, from God; and though, as was shewn in our first Lecture, incapable of existing, in any high perfection, separately from the light of Revelation; is, nevertheless,
 
 not that which B,evelation, in the customary sense of the word, is given to afford.
 
-Eevelation assumes the other as something al-
+Revelation assumes the other as something al-
 
 ready known, and takes its sentiments and expressions as vehicles for the conveyance of its own ideas; -- there being a perfect analogy between all that belongs to man as an inhabitant of a natural world, and belongs to or concerns him as the heir of a spiritual one; of course, between the light of nature and the light of heaven.
 Thus the analogical language of the Word of God, though it never uses abstract, metaphysical expressions, is not confined to the mention of the irrational and inanimate parts of nature, but embraces all that arises out of man's inclinations and feelings as an animal and naturally rational being, and as a member of civil society; because all this answers, by a decided mutual relation, to that which belongs to his spiritual affections and feelings, as an immortal and spiritually rational being, designed to become a memThe Divine Truth then, when descending ber of angelic society.
 into the world of nature, clothes itself, in part, with language taken from man's ideas as a naturally rational and social being, and in part, from his ideas as an animal being, or from the ideas of things necessaiy to his merely animal existence; the whole being bottomed on the images presented to his thoughts by outward and material
 Between all these and things purely spiritual and divine,
 nature.
-there is a constant Eelation of Analogy: and the application of them, by Infinite Wisdom and Knowledge, to the expression of spiritual and divine subjects, forms the truly Divine Style of Writing,
+there is a constant Revelation of Analogy: and the application of them, by Infinite Wisdom and Knowledge, to the expression of spiritual and divine subjects, forms the truly Divine Style of Writing,
 and marks the book in which it is found as a truly Divine Com-
 
 position.
@@ -379,10 +317,10 @@ throughout, and take away that uncertainty which must attend all attempts to exp
 
 Though itself but a mis-shapen shadow, it proves the existence of the symmetrical reality, by an imperfect apprehension of which it was produced. On this subject we will only add, here, that if it were seen that the prophecies, and indeed the other parts of the
 
-Scriptures, every where have a literal sense, in which natural events, connected with the fate of Israel and the surrounding nations, are referred to, but that all these natural events are themselves types and representations of things of spiritual, yea, of eternal moment; then, at any rate, we should regard the Scriptures, as being every where consistent with themselves, -- every where written upon one uniform system: and we should only want the knowledge of the Eelation which all natural things bear to spiritual, to possess a Eule of certain interpretation.
+Scriptures, every where have a literal sense, in which natural events, connected with the fate of Israel and the surrounding nations, are referred to, but that all these natural events are themselves types and representations of things of spiritual, yea, of eternal moment; then, at any rate, we should regard the Scriptures, as being every where consistent with themselves, -- every where written upon one uniform system: and we should only want the knowledge of the Revelation which all natural things bear to spiritual, to possess a Eule of certain interpretation.
 
 2. Even an approach to this has been made by that great genius, Sir Isaac Newton; who, though his explanations of prophecy have not been generally accepted, yet laid down a Rule of
-Analogy, or Mutual Eelation, between the things mentioned and adopted.
+Analogy, or Mutual Revelation, between the things mentioned and adopted.
 
 the things meant, which succeeding commentators have eagerly
 But alas ! his ride does not extend far enough; it not pointing out an analogy between natural things and spiritual things, but only between natural things of a lower order and those of a higher: however, as being an approximation to the true rule of interpretation, and thus tending, as far as it goes, to point to the true rule and confirm it, we will state his system as explained by himself. He delivers it in these words: "The figurative language of the Prophets is taken from the analogy between the world natural, and an empire or kingdom considered as a world politic. Accordingly, the whole world natural, consisting of heaven and earth, signifies the whole world politic, consisting of thrones and people, or so much of it as is considered in prophecy: and the
@@ -451,7 +389,7 @@ Scripture have thus had a fulfilment in external events; and could all their mys
 ing historical circumstances;
 tual things described in the ulterior sense of the prophetic language,
 
-were typically pictured by such external events; -- that a spiritual fulfilment was at the same time primarily regarded, and that oi this was given, in the corresponding historical circumstances, a
+were typically pictured by such external events; -- that a spiritual fulfilment was at the same time primarily regarded, and that of this was given, in the corresponding historical circumstances, a
 In agreement, then, with the symbolic scenical representation.
 learned authors to whom we have referred, it is to be assumed as an unquestionable fact, that the language of prophecy is composed of series of analogies and mutual relations: but, in agreement with the character and necessary design of a divinely inspired composition, the analogies and relations properly intended, are not those which may be traced between certain natural things and certain other natural things, but between natural things and spiritual.
 The general spiritual objects regarded are, the Lord, the soul of man, his state hereafter, and the church, as the medium of ministering spiritual things to man.
@@ -562,11 +500,11 @@ There are f But it is not called a coming from Edom and Bozrah.
 
 
 prophecies, which, intimate a great slaughter of the enemies of God and his people, which remain to be fulfilled: these, in Ezekiel, ch.
-xxxviii., and in the Eevelation of St. John, ch. xx., are called Gog
+xxxviii., and in the Revelation of St. John, ch. xx., are called Gog
 This prophecy of Isaiah may possibly refer to the and Magog.
 same or the like event.
 "We need not be at a loss to determine the
-Person who is here introduced as stained with treading the winepress, if we consider how St. John, in the Eevelation, has applied this image of the prophet.
+Person who is here introduced as stained with treading the winepress, if we consider how St. John, in the Revelation, has applied this image of the prophet.
 
 Eev. xix. 13, 15, 16."*
 
@@ -607,7 +545,7 @@ natural events spoken of should actually be performed.
 it may be so: if any man can prove it to be so always, we can have no objection; since, wherever an outward fulfilment takes of the prophecy.
 
 place, the actual occurrences become, themselves, t}rpes of the same spiritual things as are principally referred to in the words
-But if the divine origin of prophecy can still be maintained, even where no outward accomplishment of it can be satisfactorily shewn, the authority of Eevelation is certainly made more secure. And it is well known, that though many of the predictions of Scripture have had a clear outward fulfilment in some of their leading points, yet this can seldom be distinctly traced through the subordinate particulars: which throws over them so much obscurity, that the Infidel finds a pretence for
+But if the divine origin of prophecy can still be maintained, even where no outward accomplishment of it can be satisfactorily shewn, the authority of Revelation is certainly made more secure. And it is well known, that though many of the predictions of Scripture have had a clear outward fulfilment in some of their leading points, yet this can seldom be distinctly traced through the subordinate particulars: which throws over them so much obscurity, that the Infidel finds a pretence for
 Such rejection is certainly
 Many Scripture prophecies have had so plain an outward fulfilment in their leading points, that, while these alone are regarded, there is no room for dispute: the conclusion then should rejecting the application altogether.
 
@@ -623,16 +561,16 @@ Thus, the whole is arranged with adany consistent sense at all.
 Many predictions are given, which have had, in mirable wisdom.
 their main points, so striking an outward accomplishment, as is calculated to awaken the attention even of those who will believe nothing which they cannot verify by their outward senses; and upon a closer inspection other parts will be found, calculated to raise the mind to more elevated contemplations, and to satisfy the understanding, that Divine Prophecy has higher objects than to announce the fate of nations, or even than, by such marks of
 
-Omniscience, to evince the divine origin of Eevelation.
+Omniscience, to evince the divine origin of Revelation.
 
 (2.) That the prophecy of Ezekiel before us, of the invasion of the Land of Israel by Gog and his consequent destruction, has no connexion with the affairs of the Israelites or any other nations in particular, thus was not intended to have any outward accomplish-
 
-ment, is evident from the parallel passage in the Eevelation, referred to in the extract above given from Bishop Lowth. In Ezekiel, the irruption of Gog is described as taking place, when the people of
+ment, is evident from the parallel passage in the Revelation, referred to in the extract above given from Bishop Lowth. In Ezekiel, the irruption of Gog is described as taking place, when the people of
 Israel, having returned from captivity, are enjoying their country in peace; -- "It is brought forth out of the nations, and they shall dwell safely all of them* ;" -- "Therefore, son of man, prophesy,
 
 and say unto Gog, Thus saith the Lord God; In that day, when my people of Israel dwelleth safely, shalt thou not know it? And thou shalt come from thy place out of the north parts, thou, and many people with thee, all of them riding upon horses, a great company and a mighty army; and thou shalt come up against my peopje of Israel, as a cloud to cover the landf;" &c.
 Very similar are the circumstances referred to in the parallel passage of the
-Eevelation, though they are there described under very different images. An interval of security is promised, and represented as a period in which the martyrs "lived and reigned with Christ a thousand years! ;" after which the desperate enemy is to invade
+Revelation, though they are there described under very different images. An interval of security is promised, and represented as a period in which the martyrs "lived and reigned with Christ a thousand years! ;" after which the desperate enemy is to invade
 Judaea and besiege Jerusalem: "And when the thousand years are expired, Satau shall be loosed out of prison, and shall go out to
 
 * Ezek. xxxviii. 8.
@@ -657,7 +595,7 @@ Revelation was given to John; and after this time, no other fulfilment of it was
 (I deem it needless to notice the attempts neither, was the other.
 mat have been made to find a solution of Ezekiel's prediction in me troubles which the Jews experienced from the Macedonian
 Gog and Magog, who inhabited, according to the kings of Syria.
-Eevelation, "the four corners" of the earth, and, according to
+Revelation, "the four corners" of the earth, and, according to
 Ezekiel, "the sides of the north*," both which phrases are evidently designed to express extreme remoteness, cannot possibly be names for Syria, the immediate neighbour of Judsea: nor was any attack upon Judsea by the Antiochi attended with the total de-
 
 struction of the invading nation.
@@ -1428,7 +1366,7 @@ We proceed then, first, to investigate the meaning of the Lord's title of the So
 Analogy.
 
 (5.) A very remarkable circumstance connected with the use of the phrase, "Son of man", in application to the Lord Jesus Christ,
-is this; that, except in a passage of Daniel and two in the Eevelation, it is never applied to him except by his own mouth: and in those instances is not addressed to him, but is used of him, by
+is this; that, except in a passage of Daniel and two in the Revelation, it is never applied to him except by his own mouth: and in those instances is not addressed to him, but is used of him, by
 The phrases "Son prophets speaking under inspiration from him.
 of God", and "Son of man", occur, in reference to him, with nearly equal frequency, and are each mentioned about eighty times.
 The title "Son of God", though sometimes used by himself, is much oftener applied to him by others; whereas the title "Son of man" is never given to him, except in the above three instances,

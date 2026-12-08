@@ -91,6 +91,7 @@
       "name": "project-words",
       "path": "${workspaceFolder}/../swedenborg-dictionaries/.dictionaries/project-words.txt",
       "description": "Words used in this project",
+      "scope": "workspace",
       "addWords": true
     }
   },
