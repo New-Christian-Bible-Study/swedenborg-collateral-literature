@@ -12,5 +12,15 @@ cat $SOURCES |uconv --callback escape -f UTF-8 -t ASCII |grep -oP "%U[0-9A-F]{4}
 → :U+2192 RIGHTWARDS ARROW
 
 ## which are replaced by/with: 
-sed -Ei s/$'\u00A0'/' '/g fromfile && sed -Ei s/$'\u2013'/--/g fromfile && sed -Ei s/$'\u2014'/--/g fromfile && sed -Ei s/$'\u2018'/\'/g fromfile && sed -Ei s/$'\u2019'/\'/g fromfile && sed -Ei s/$'\u201C'/\"/g fromfile && sed -Ei s/$'\u201D'/\"/g fromfile && sed -Ei s/$'\u2026'/'...'/g fromfile
+sed -Ei s/$'\u00A0'/' '/g $fromfile && sed -Ei s/$'\u2013'/--/g $fromfile && sed -Ei s/$'\u2014'/--/g $fromfile && sed -Ei s/$'\u2018'/\'/g $fromfile && sed -Ei s/$'\u2019'/\'/g $fromfile && sed -Ei s/$'\u201C'/\"/g $fromfile && sed -Ei s/$'\u201D'/\"/g $fromfile && sed -Ei s/$'\u2026'/'...'/g $fromfile
+
+Except that Noble's Assertions contains at least these additionals:
+§ :U+00A7 SECTION SIGN
+« :U+00AB LEFT-POINTING DOUBLE ANGLE QUOTATION MARK
+» :U+00BB RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK
+— :U+2014 EM DASH
+• :U+2022 BULLET
+€ :U+20AC EURO SIGN
+■ :U+25A0 BLACK SQUARE
+
 
