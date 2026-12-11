@@ -7,6 +7,7 @@
 :toclevels: 2
 :showtitle:
 // additions for the PDF:
+:creator: NewChristianBibleStudy.org
 :reproducible:
 :listing-caption: Listing
 //:source-highlighter: rouge
