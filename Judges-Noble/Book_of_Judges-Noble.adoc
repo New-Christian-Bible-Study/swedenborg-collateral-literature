@@ -1,5 +1,5 @@
 = Book of Judges
-By the Rev. Samuel Nobel - 1856
+By the Rev. Samuel Noble - 1856
 :fullbook:
 :doctype: book
 :toc: preamble
@@ -18,12 +18,12 @@ It also had a severe paucity of punctuation or paragraphing.
 
 I read it all carefully, and liberally added punctuation, sentencing, paragraphing, and in some cases outlining, in order to enable a reading of the meaning.
 
-Further such editing is encouraged throughout this work.
+Further such editing/styling is encouraged throughout this work; and of Bruce's Kings;
+both of these should be modified to suit any editor who is inspired by them.
 
 ////
 
 // use {attribuite} 'docdir' for includes
-
 
 include::{docdir}/Judges-Noble/index.adoc[]
 

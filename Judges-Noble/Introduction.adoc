@@ -1,0 +1,18 @@
+= Book of Judges
+By the Rev. Samuel Noble - 1856
+:ncbs-chapters:
+
+
+== Introduction only
+
+include::{docdir}/Judges-Noble/template-attributes.adoc[]
+
+
+include::{docdir}/Judges-Noble/index.adoc[]
+
+include::{docdir}/Judges-Noble/Preface.adoc[]
+
+include::{docdir}/Judges-Noble/Preliminary.adoc[]
+
+
+

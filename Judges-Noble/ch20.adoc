@@ -1,7 +1,7 @@
 ifndef::fullbook[]
 ifndef::ncbs-chapters[]
 = Book of Judges - Sermon 20
-By the Rev. Samuel Nobel - 1856
+By the Rev. Samuel Noble - 1856
 include::{docdir}/Judges-Noble/template-attributes.adoc[]
 Single sermon from the published volume.
 endif::[]
@@ -9,7 +9,7 @@ endif::[]
 
 
 
----
+
 == Sermon XX. Judges 11:30-31 --Part 3
 
 "_And Jephthah vowed a vow unto the Lord, and said, If thou shalt without fail deliver the children of Amman into my hands, Then it shall be, that whatsoever cometh forth of the doors of my house to meet me, when I return in peace from the children of Amman, shall surely be the Lord's, and I will offer it up for a burnt offering._" (Judges 11:30-31)

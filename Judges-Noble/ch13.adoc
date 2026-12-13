@@ -1,7 +1,7 @@
 ifndef::fullbook[]
 ifndef::ncbs-chapters[]
 = Book of Judges - Sermon 13
-By the Rev. Samuel Nobel - 1856
+By the Rev. Samuel Noble - 1856
 include::{docdir}/Judges-Noble/template-attributes.adoc[]
 Single sermon from the published volume.
 endif::[]
@@ -9,7 +9,7 @@ endif::[]
 
 
 
----
+
 == Sermon XIII. Judges 6:11-24 --Part 2
 
 "_And there came an angel of the Lord, and sat under an oak which (was) in Ophrah, that (pertained) unto Joash the Abi-ezrite: And his son Gideon threshed wheat by the wine press, to hide it from the Midianites. +

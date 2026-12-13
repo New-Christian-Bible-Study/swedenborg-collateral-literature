@@ -1,14 +1,14 @@
 ifndef::fullbook[]
 ifndef::ncbs-chapters[]
 = Book of Judges - Sermon 5
-By the Rev. Samuel Nobel - 1856
+By the Rev. Samuel Noble - 1856
 include::{docdir}/Judges-Noble/template-attributes.adoc[]
 Single sermon from the published volume.
 endif::[]
 endif::[]
 
 
----
+
 == Sermon V. Judges 3:12-14
 
 "_And the children of Israel did evil again in the sight of the Lord: and the Lord strengthened Eglon the king of Moab against Israel, because they had done evil in the sight of the Lord. And he gathered unto him the children of Ammon, and Amalek, and went and smote Israel, and possessed the city of palm trees. So the children of Israel served Eglon the king of Moab eighteen years._" (Judges 3:12-14)
@@ -39,7 +39,6 @@ being a principle implanted in our nature to serve as a means of our passing fro
 
 and without which this great object of our creation could not be accomplished.
 
----
 
 Now it is inherent in the love of knowledge, to be more delighted with things of a recondite and abstruse nature than with such as are common, and plain, or with knowledges of a high, than with those of a low, order.
 
@@ -52,8 +51,6 @@ knowledge respecting them is capable of affording a delight altogether similar t
 but with many persons more exquisite, because it is seen that they relate to more noble and exalted subjects.
 
 Still this is a natural delight: it is the natural man, or the natural part of our frame which is affected by it; which, when it regards the profoundest arcana of the Holy Word merely in the light of curious information, feels no repugnance at hearing of it, and experiences in it a gratification similar in its nature to what it feels on hearing of new discoveries in science, or in reading the works of adventurous and intelligent travellers or of elegant historians.
-
----
 
 But when, in addition to an exposition of some of the general spiritual contents of the Holy Word, an application is made of them to individual states, there is room to apprehend that some minds, even of those who have entered on the work of regeneration and are sincerely desirous to advance in it, may feel alarm at the apparent magnitude of the work; 
 

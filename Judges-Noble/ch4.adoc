@@ -1,7 +1,7 @@
 ifndef::fullbook[]
 ifndef::ncbs-chapters[]
 = Book of Judges - Sermon 4
-By the Rev. Samuel Nobel - 1856
+By the Rev. Samuel Noble - 1856
 include::{docdir}/Judges-Noble/template-attributes.adoc[]
 Single sermon from the published volume.
 endif::[]
@@ -9,7 +9,7 @@ endif::[]
 
 
 
----
+
 == Sermon IV. Judges 3:5-11
 
 "_And the children of Israel dwelt among the Canaanites, and Hittites, and Amorites, and Perizzites, and Hivites, and Jebusites: and they took their daughters to be their wives, and gave their daughters to their sons, and served their gods. And the children of Israel did evil in the sight of the Lord, and forgat the Lord their God, and served Baalim and the groves. Therefore the anger of the Lord was hot against Israel, and he sold them into the hand of Chushan-rishathaim king of Mesopotamia: and the children of Israel served Chushan-rishathaim eight years. And when the children of Israel cried unto the Lord, the Lord raised up a deliverer to the children of Israel, who delivered them, even Othniel the son of Kenaz, Caleb's younger brother. And the Spirit of the Lord came upon him, and he judged Israel, and went out to war: and the Lord delivered Chushan-rishathaim king of Mesopotamia, into his hand; and his hand prevailed against Chushan-rishathaim. And the land had rest forty years._" (Judges 3:5-11)

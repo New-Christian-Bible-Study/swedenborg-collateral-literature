@@ -1,9 +1,9 @@
 ifndef::fullbook[]
 ifndef::ncbs-chapters[]
 = Book of Judges - Sermon 1
-By the Rev. Samuel Nobel - 1856
+By the Rev. Samuel Noble - 1856
 include::{docdir}/Judges-Noble/template-attributes.adoc[]
-Single sermon from the published combined volume.
+Single sermon from the published volume.
 //include::{docdir}/Judges-Noble/Preface.adoc[]
 //include::{docdir}/Judges-Noble/Preliminary.adoc[]
 endif::[]
@@ -11,11 +11,11 @@ endif::[]
 
 
 
----
+
 
 == Sermon I. Judges 1:1-7
 
-"_Now after the death of Joshua it came to pass, that the children of Israel asked the Lord, saying, Who shall go up for us against the Canaanites first, to fight against them? And the Lord said, Judah shall go up: behold, I have delivered the land into his hand. And Judah said unto Simeon his brother, Come up with me into my lot, that we may fight against the Canaanites: and I likewise will go with thee into thy lot. So Simeon went with him. And Judah went up; and the Lord delivered the Canaanites and the Perizzites into their hand; and they slew of them in Bezek ten thousand men. And they found Adoni-bezek in Bezek: and they fought against him, and they slew the Canaanites and the Perizzites. But Adoni-bezek fled; and they pursued after him, and caught him, and cut off his thumbs and his great toes. And Adoni-bezek said, Threescore and ten kings, having their thumbs and their great toes cut off, gathered their meat under my table: as I have done, so hath God requited me. And they brought him to Jerusalem, and there he died._" (Judges 1:1-7)
+"_Now after the death of Joshua it came to pass, that the children of Israel asked the Lord, saying, Who shall go up for us against the Canaanites first, to fight against them? And the Lord said, Judah shall go up: behold, I have delivered the land into his hand. And Judah said unto Simeon his brother, Come up with me into my lot, that we may fight against the Canaanites: and I likewise will go with thee into thy lot. So Simeon went with him. And Judah went up; and the Lord delivered the Canaanites and the Perizzites into their hand; and they slew of them in Bezek ten thousand men. And they found Adoni-bezek in Bezek: and they fought against him, and they slew the Canaanites and the Perizzites. But Adoni-bezek fled; and they pursued after him, and caught him, and cut off his thumbs and his great toes. And Adoni-bezek said, Threescore and ten kings, having their thumbs and their great toes cut off, gathered their meat under my table: as I have done, so hath God requited me. And they brought him to Jerusalem, and there he died._"
 
 It is abundantly demonstrated in the doctrines of the New Church, that the whole Word of God contains a spiritual sense under the veil of the literal expression, and that this is true in regard to the historical narratives, as well as in regard to the prophecies, psalms, and the rest. At the same time it is largely shown in those doctrines, and is a truth never to be laid out of sight, that the existence of a spiritual sense universally, in the Word of God, by no means interferes with the reality of the facts literally recorded. This I mention because our sentiments in this respect have been often misrepresented. We do not, as Paul declares of the Christian dispensation in general, make void the law of God by the faith we possess in its interior contents, but we establish the law; maintaining the literal sense as we found it, and believing the facts narrated to have really taken place; while we conceive that by believing them all to be at the same time representative of spiritual things, we behold them in a light which renders them worthy of possessing a place in the very Word of God, and we embrace a view of them which does not abolish the sacred Record, but fulfils it, by shewing it to involve contents which fill it indeed, and without which it would be but an empty shell, exhibiting little that could establish its divine original.
 

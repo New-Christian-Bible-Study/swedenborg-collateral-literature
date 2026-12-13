@@ -1,3 +1,8 @@
+// anticipating different attributes for different purposes
+// :fullbook: uses will include all sections
+// :ncbs-chapters: uses are for potentially multiple author Sections combined into a Bible Chapter
+// other types, such as the Reigns of Kings, can adopt further
+// I'm seeking to avoid nested ifdef's everywhere
 :toclevels: 2
 // additions for the PDF:
 :reproducible:
@@ -10,11 +15,23 @@
 {empty}
 
 //Begin inserting frontpiece text
+ifdef::ncbs-chapters[]
+Extracted from the full book +
+"Book of Judges --
+Sermons
+In Explanation Of
+The Singular Histories
+Recorded In The Portion Of
+The Sacred Volume
+Comprised In
+The First Eleven Chapters Of Judges" +
+printed 1856 in London by James S. Hodson
+endif::[]
 
-//ifdef::ncbs-chapters[]
+ifdef::fullbook[]
 {doctitle} +
 {author}
-//endif::[]
+endif::[]
 
 Edited and Printed by NCBS +
 from best available representations of original manuscript.
@@ -25,7 +42,7 @@ Last Revised {docdate}
 
 
 ////
-I've decided against forcing a pagebreak after this header;
+I've decided against forcing a page break after this header;
 in favor of letting each use include additional material.
 ////
 {empty}

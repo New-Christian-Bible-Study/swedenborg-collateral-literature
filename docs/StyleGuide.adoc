@@ -166,9 +166,9 @@ append the spaceplus sequence  ` +`
 
 ==== ##[.underline]#Thematic Breaks:###
 
-Several titles use a visible paragraph separator to indicate a thematic break. For our project, these should be converted to three dashes.
+Several titles use a visible paragraph separator to indicate a thematic break. The official asciidoc markup is three apostrophes ('''), but to accommodate Markdown style, three of almost any punctuation can be used, with or with spaces between them.
 
----
+'''
 
 
 ==== ##[.underline]#Page Breaks:###
