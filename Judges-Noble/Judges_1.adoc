@@ -1,7 +1,7 @@
 = Judges 1
 By the Rev. Samuel Noble - 1856
 :ncbs-chapters:
-//:toc: preamble 
+:toc: preamble 
 include::{docdir}/Judges-Noble/template-attributes.adoc[]
 
 
