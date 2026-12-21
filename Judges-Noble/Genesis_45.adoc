@@ -1,0 +1,12 @@
+= Judges 3
+By the Rev. Samuel Noble - 1856
+:ncbs-chapters:
+//:toc: preamble
+include::{docdir}/Judges-Noble/template-attributes.adoc[]
+
+
+include::{docdir}/Judges-Noble/ch6.adoc[]
+
+//for the explication of Benjamin in the circumstance of meeting Joseph in Egypt.
+
+
